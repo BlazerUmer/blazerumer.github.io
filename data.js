@@ -64,7 +64,7 @@ const SITE = {
       place: "NASTP,Cantt",
       text: "Competing at Haven Lahore, an exciting hackathon hosted by Hack Club, our team pushed our creativity and coding skills to the limit, built something truly memorable, and won first place.",
       photos: [
-        { src: "images/events/Haven Lahore.jpg", title: "Our winning picture" }
+        { src: "images/events/Haven Lahore.JPG", title: "Our winning picture" }
       ]
     }
   ]
