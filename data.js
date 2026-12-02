@@ -32,7 +32,7 @@ const SITE = {
       icon: "godot"
     },
     {
-      title: "Programming Fundamentals Project",
+      title: "PF Project Rickshaw Rush",
       desc: "A 3D game made using raylib c++ and custom 3D models made in blender.",
       tags: ["C++", "GitHub", "Opensource"],
       url: "https://github.com/BlazerUmer/Ricksaw-Rush-.PF-Project",
@@ -55,7 +55,7 @@ const SITE = {
       text: "Game Developers from Game District were invited and our team got the opportunity to present a game idea. We went with a story game called Ethan's Memoir which sadly did not win but we got an opportunity to learn and grow.",
       photos: [
         { src: "images/events/acm game dev.jpg", title: "Taken from FAST-NUCES Lahore Facebook" }
-        // add more if needed
+        //add more if needed
       ]
     },
     {
