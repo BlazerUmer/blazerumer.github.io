@@ -32,17 +32,17 @@ const SITE = {
       icon: "godot"
     },
     {
-      title: "Programming Fundamentals Coursework",
-      desc: "C++ projects with a focus on efficiency and learning ability.",
-      tags: ["C++", "GitHub"],
-      url: "https://github.com/BlazerUmer/Programming-Fundamentals-Assignments",
+      title: "Programming Fundamentals Project",
+      desc: "A 3D game made using raylib c++ and custom 3D models made in blender.",
+      tags: ["C++", "GitHub","Opensource"],
+      url: "https://github.com/BlazerUmer/Ricksaw-Rush-.PF-Project",
       icon: "github"
     },
     {
-      title: "Slime Fighter",
-      desc: "A 2d platforming game made using a tutorial.",
+      title: "Astral Express",
+      desc: "A 2d platformer/Shooter that won Haven lahore, an event by Hackclub.",
       tags: ["Godot","GDScript"],
-      url: "https://github.com/BlazerUmer/My-First-game-in-godot.-Slime-Fighter",
+      url: "https://github.com/ahmad-codes-ai/Haven-Game-Jam",
       icon: "godot"
     }
   ],
@@ -57,6 +57,14 @@ const SITE = {
         { src: "images/events/acm game dev.jpg", title: "Taken from FAST-NUCES Lahore Facebook" },
         //add more if needed
       ]
+    }
+    {
+      title: "Haven Lahore",
+      date: "November 2026",
+      place: "NASTP,Cant",
+      text: "Competing at Haven Lahore, an exciting hackathon hosted by Hack Club, our team pushed our creativity and coding skills to the limit, built something truly memorable, and won first place.",
+      photos: [
+        { src: "images/events/Haven Lahore.jpg", title: "Our winning picture" },
     }
   ]
 };
