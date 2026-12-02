@@ -2,14 +2,14 @@ const SITE = {
   name: "Muhammad Umer",
   role: "3D artist, Programmer, and Game Developer",
   tagline: "Blender renders, C++ and Godot projects, and open source work.",
-  
+
   // Email split into two strings to hide from basic web scrapers
   email: "Umerharoon4590" + "@" + "gmail.com",
 
   // Your usernames. While github is "yourname" the site shows placeholder
   // contribution data; set your real username to load live data
   github: "BlazerUmer",
-  
+
   // Update this below if you change your custom URL on LinkedIn!
   linkedin: "muhammad-umer-fast",
   instagram: "kms_umer",
@@ -27,21 +27,21 @@ const SITE = {
     {
       title: "PikoBox",
       desc: "A small 2D platforming game made in godot for Jam Game by Hacklub.",
-      tags: ["Godot", "GDScript","Opensource"],
+      tags: ["Godot", "GDScript", "Opensource"],
       url: "https://mrblxze.itch.io/piko-box",
       icon: "godot"
     },
     {
       title: "Programming Fundamentals Project",
       desc: "A 3D game made using raylib c++ and custom 3D models made in blender.",
-      tags: ["C++", "GitHub","Opensource"],
+      tags: ["C++", "GitHub", "Opensource"],
       url: "https://github.com/BlazerUmer/Ricksaw-Rush-.PF-Project",
       icon: "github"
     },
     {
       title: "Astral Express",
       desc: "A 2d platformer/Shooter that won Haven lahore, an event by Hackclub.",
-      tags: ["Godot","GDScript"],
+      tags: ["Godot", "GDScript"],
       url: "https://github.com/ahmad-codes-ai/Haven-Game-Jam",
       icon: "godot"
     }
@@ -54,17 +54,18 @@ const SITE = {
       place: "FAST NUCES Lahore",
       text: "Game Developers from Game District were invited and our team got the opportunity to present a game idea. We went with a story game called Ethan's Memoir which sadly did not win but we got an opportunity to learn and grow.",
       photos: [
-        { src: "images/events/acm game dev.jpg", title: "Taken from FAST-NUCES Lahore Facebook" },
-        //add more if needed
+        { src: "images/events/acm game dev.jpg", title: "Taken from FAST-NUCES Lahore Facebook" }
+        // add more if needed
       ]
-    }
+    },
     {
       title: "Haven Lahore",
       date: "November 2026",
       place: "NASTP,Cant",
       text: "Competing at Haven Lahore, an exciting hackathon hosted by Hack Club, our team pushed our creativity and coding skills to the limit, built something truly memorable, and won first place.",
       photos: [
-        { src: "images/events/Haven Lahore.jpg", title: "Our winning picture" },
+        { src: "images/events/Haven Lahore.jpg", title: "Our winning picture" }
+      ]
     }
   ]
 };
