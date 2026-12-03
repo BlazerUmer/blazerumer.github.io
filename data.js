@@ -20,6 +20,7 @@ const SITE = {
     { src: "images/render-2.png", title: "A low Poly Sword in the Stone", tools: "Blender" },
     { src: "images/render-3.png", title: "Cup and Vase Practise Model", tools: "Blender" },
     { src: "images/render-4.png", title: "A Brain", tools: "Blender" }
+    { src: "images/video-1.png", title: "My first 3D Animation!", tools: "Blender" }
   ],
 
   // icon: godot | github | code | cpp | blender | git
