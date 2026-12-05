@@ -27,10 +27,10 @@ const SITE = {
   // icon: godot | github | code | cpp | blender | git
   projects: [
     {
-      title: "PikoBox",
-      desc: "A small 2D platforming game made in godot for Jam Game by Hacklub.",
-      tags: ["Godot", "GDScript", "Opensource"],
-      url: "https://mrblxze.itch.io/piko-box",
+      title: "Astral Express",
+      desc: "A 2d platformer/Shooter that won Haven lahore, an event by Hackclub.",
+      tags: ["Godot", "GDScript"],
+      url: "https://github.com/ahmad-codes-ai/Haven-Game-Jam",
       icon: "godot"
     },
     {
@@ -41,12 +41,26 @@ const SITE = {
       icon: "github"
     },
     {
-      title: "Astral Express",
-      desc: "A 2d platformer/Shooter that won Haven lahore, an event by Hackclub.",
-      tags: ["Godot", "GDScript"],
-      url: "https://github.com/ahmad-codes-ai/Haven-Game-Jam",
+      title: "PikoBox",
+      desc: "A small 2D platforming game made in godot for Jam Game by Hacklub.",
+      tags: ["Godot", "GDScript", "Opensource"],
+      url: "https://mrblxze.itch.io/piko-box",
       icon: "godot"
-    }
+    },
+     {
+      title: "Slime Fighter",
+      desc: "My first game in godot made using brackeys tutorial video.",
+      tags: ["Godot", "GDScript"],
+      url: "https://github.com/BlazerUmer/My-First-game-in-godot.-Slime-Fighter",
+      icon: "godot"
+    },
+    {
+      title: "Programming Fundamental Assignments",
+      desc: "My first semester assignments of programming fundamentals.",
+      tags: ["Godot", "GDScript"],
+      url: "https://github.com/BlazerUmer/Programming-Fundamentals-Assignments",
+      icon: "godot"
+    },
   ],
 
   events: [
