@@ -59,7 +59,7 @@ const SITE = {
       desc: "My first semester assignments of programming fundamentals.",
       tags: ["Godot", "GDScript"],
       url: "https://github.com/BlazerUmer/Programming-Fundamentals-Assignments",
-      icon: "godot"
+      icon: "github"
     },
   ],
 
