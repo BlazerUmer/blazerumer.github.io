@@ -810,9 +810,10 @@ ul {
 
 .lightbox {
     margin: auto;
-    max-width: min(92vw, 1200px);
+    width: min(92vw, 900px);
+    max-width: 92vw;
     max-height: 92vh;
-    padding: 14px;
+    padding: 16px 16px 14px;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--panel);
@@ -824,38 +825,54 @@ ul {
         background: rgba(10, 7, 14, .88);
     }
 
-    .lightbox img,
-    .lightbox video {
-        max-width: 100%;
-        max-height: 78vh;
-        display: block;
-        margin: 0 auto;
-        border-radius: 3px;
-    }
+.lightbox-media {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
-    .lightbox p {
-        margin-top: 10px;
-        font-size: 13px;
-        color: var(--muted);
-    }
+.lightbox img,
+.lightbox video {
+    width: 100%;
+    max-width: 100%;
+    max-height: 72dvh;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #0f0c14;
+    display: block;
+    margin: 0 auto;
+    border-radius: 3px;
+}
 
-    .lightbox button {
-        position: absolute;
-        top: 10px;
-        right: 10px;
-        z-index: 2;
-        background: rgba(21, 17, 27, .85);
-        border: 1px solid var(--line);
-        border-radius: 4px;
-        color: var(--purple-soft);
-        padding: 4px;
-        cursor: pointer;
-    }
+.lightbox img {
+    width: auto;
+    aspect-ratio: auto;
+}
 
-        .lightbox button:hover {
-            color: var(--warm);
-            border-color: var(--warm);
-        }
+.lightbox p {
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.lightbox button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    background: rgba(21, 17, 27, .85);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--purple-soft);
+    padding: 4px;
+    cursor: pointer;
+}
+
+    .lightbox button:hover {
+        color: var(--warm);
+        border-color: var(--warm);
+    }
 
 .about-top {
     display: grid;
@@ -1240,6 +1257,16 @@ section[id] {
     .skill-grid {
         grid-template-columns: 1fr;
     }
+
+    .lightbox {
+        width: 95vw;
+        padding: 12px;
+    }
+
+        .lightbox img,
+        .lightbox video {
+            max-height: 62dvh;
+        }
 }
 
 @media (max-width: 400px) {
