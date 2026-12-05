@@ -2,9 +2,19 @@
 const $ = (s, r = document) => r.querySelector(s);
 
 /* ---------- Renders ---------- */
+function isVideoSrc(src = "") {
+  return /\.(mp4|webm|ogg|mov)(\?.*)?$/i.test(src);
+}
+
 function renderTile(r, extra = "") {
-  return `<a class="render ${extra}" href="${r.src}" data-title="${r.title}">
-    <img src="${r.src}" alt="${r.title}" loading="lazy"></a>`;
+  const videoSrc = r.video || (isVideoSrc(r.src) ? r.src : "");
+  const videoAttr = videoSrc ? ` data-video="${videoSrc}"` : "";
+  const badge = videoSrc
+    ? `<span class="video-badge" aria-hidden="true">▶</span>`
+    : "";
+
+  return `<a class="render ${extra}${videoSrc ? " is-video" : ""}" href="${r.src}" data-title="${r.title}"${videoAttr}>
+    <img src="${r.src}" alt="${r.title}" loading="lazy">${badge}</a>`;
 }
 
 function initHomeRenders() {
@@ -72,27 +82,52 @@ function initLightbox() {
   const dlg = document.createElement("dialog");
   dlg.className = "lightbox";
   dlg.innerHTML = `<button type="button" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
-    <img alt=""><p></p>`;
+    <div class="lightbox-media"></div><p></p>`;
   document.body.appendChild(dlg);
-  const img = $("img", dlg), cap = $("p", dlg);
+
+  const media = $(".lightbox-media", dlg);
+  const cap = $("p", dlg);
+
+  const stopVideo = () => {
+    const vid = $("video", media);
+    if (vid) {
+      vid.pause();
+      vid.removeAttribute("src");
+      vid.load();
+    }
+    media.innerHTML = "";
+  };
 
   document.addEventListener("click", (e) => {
     const tile = e.target.closest("a.render");
     if (tile) {
       e.preventDefault();
       if (tile.querySelector("img.missing")) return;
-      img.src = tile.getAttribute("href");
-      cap.textContent = tile.dataset.title || "";
+
+      stopVideo();
+      const videoSrc = tile.dataset.video;
+      const title = tile.dataset.title || "";
+
+      if (videoSrc) {
+        media.innerHTML = `<video src="${videoSrc}" poster="${tile.getAttribute("href")}" controls autoplay playsinline></video>`;
+      } else {
+        media.innerHTML = `<img src="${tile.getAttribute("href")}" alt="${title}">`;
+      }
+
+      cap.textContent = title;
       dlg.showModal();
     } else if (e.target === dlg || e.target.closest(".lightbox button")) {
+      stopVideo();
       dlg.close();
     }
   });
+
+  dlg.addEventListener("close", stopVideo);
 }
 
 /* ---------- Hide broken images so gradient placeholders show ---------- */
 function hideBrokenImages() {
-  document.querySelectorAll(".render img").forEach((img) => {
+  document.querySelectorAll(".render:not(.is-video) img").forEach((img) => {
     const hide = () => img.classList.add("missing");
     img.addEventListener("error", hide);
     if (img.complete && img.naturalWidth === 0) hide();

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Newreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,700&display=swap");
 
 :root {
     --bg: #15111b;
@@ -44,7 +44,6 @@ ul {
     list-style: none;
 }
 
-
 .wrap {
     max-width: var(--maxw);
     margin: 0 auto;
@@ -52,14 +51,14 @@ ul {
 }
 
 /* ---------- Icons ---------- */
-.hero h1 
-{
+.hero h1 {
     font-size: clamp(39px, 5.3vw, 50px);
 }
-.tagline strong 
-{
+
+.tagline strong {
     font-weight: 700;
 }
+
 .icon {
     width: 20px;
     height: 20px;
@@ -87,7 +86,6 @@ ul {
     }
 
 /* ---------- Nav ---------- */
-
 .nav {
     position: sticky;
     top: 0;
@@ -230,7 +228,6 @@ ul {
     }
 
 /* ---------- Skill set ---------- */
-
 .skills {
     display: flex;
     align-items: center;
@@ -414,6 +411,26 @@ ul {
     .render img.missing {
         display: none;
     }
+
+.video-badge {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    background: rgba(21, 17, 27, 0.85);
+    color: var(--purple-soft);
+    font-size: 11px;
+    line-height: 1;
+    pointer-events: none;
+    transition: color .2s, border-color .2s;
+}
+
+.render:hover .video-badge {
+    color: var(--warm);
+    border-color: var(--warm);
+}
 
 /* ---------- Projects (plain rows) ---------- */
 .project-list {
@@ -807,7 +824,8 @@ ul {
         background: rgba(10, 7, 14, .88);
     }
 
-    .lightbox img {
+    .lightbox img,
+    .lightbox video {
         max-width: 100%;
         max-height: 78vh;
         display: block;
@@ -825,6 +843,7 @@ ul {
         position: absolute;
         top: 10px;
         right: 10px;
+        z-index: 2;
         background: rgba(21, 17, 27, .85);
         border: 1px solid var(--line);
         border-radius: 4px;
@@ -845,9 +864,9 @@ ul {
     align-items: stretch;
 }
 
-.about-top > .card {
-    height: 100%;
-}
+    .about-top > .card {
+        height: 100%;
+    }
 
 .prose {
     margin-top: 14px;
@@ -1174,7 +1193,6 @@ section[id] {
 }
 
 @media (max-width: 640px) {
-    /* 1. Unhide and fix the Navigation Links */
     .nav .wrap {
         grid-template-columns: 1fr auto;
         height: auto;
@@ -1189,7 +1207,6 @@ section[id] {
         gap: 24px;
     }
 
-    /* 2. Unhide and fix the GitHub Graph */
     .gh-graph {
         overflow-x: auto;
         padding-bottom: 12px;
